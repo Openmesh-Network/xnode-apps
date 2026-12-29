@@ -497,11 +497,11 @@
       },
       "locked": {
         "dir": "moonlight-web-stream",
-        "lastModified": 1797978550,
-        "narHash": "sha256-QnQsT0Y7HCK3cSN37QJMGb4hSzOReYHg4+t8/DJy40Y=",
+        "lastModified": 1798564895,
+        "narHash": "sha256-lzkVe5jTA24sq7aF5VgOaoSmtTPZ1vPzWPxQH3d3JaY=",
         "owner": "Openmesh-Network",
         "repo": "xnode-packages",
-        "rev": "b404cb622641e16cd119397156fa4374eb541638",
+        "rev": "2ad2f23081b0e1784f4b91778e9ed08a8386c9eb",
         "type": "github"
       },
       "original": {
@@ -620,11 +620,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "lastModified": 1798465808,
+        "narHash": "sha256-R8a1KR9nCLLKNBob20JM3KihzL5r6rT0UgBOqxfIKhw=",
+        "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.xz"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1153835.c4761e97a7a1/nixexprs.tar.xz"
       },
       "original": {
         "type": "tarball",
@@ -984,11 +984,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797847909,
-        "narHash": "sha256-ieksRHuGgABDXnH1Al3QGkomQ66rGusnxh/b7Q33DZE=",
+        "lastModified": 1798540268,
+        "narHash": "sha256-2Q4X7dG/QmQnk1Z+f16QflANNduglJKnEnjszH3fiBI=",
         "owner": "Openmesh-Network",
         "repo": "xnode-auth",
-        "rev": "24548b91584284d227b334fedc82627f26a094df",
+        "rev": "6d2ada5d9d48238f0f3435f63fc5747f23ed156c",
         "type": "github"
       },
       "original": {
@@ -1059,11 +1059,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797848512,
-        "narHash": "sha256-gMFmgpdSkZnJ82HWdAVAjutocMtyySnsk2ALn/7S/yI=",
+        "lastModified": 1798558811,
+        "narHash": "sha256-0AsLXwbiR4aWE9eGNGABJdll3uw2ernmyJ9ElAG/3MI=",
         "owner": "Openmesh-Network",
         "repo": "xnode-manager",
-        "rev": "1d927ef0cbd14113b3e13515562e7001f1ac628b",
+        "rev": "7ff2268a858238be0b178daff2fe2f25d6dfa97f",
         "type": "github"
       },
       "original": {
@@ -1082,11 +1082,11 @@
         "xnode-manager": "xnode-manager"
       },
       "locked": {
-        "lastModified": 1797955371,
-        "narHash": "sha256-OgBIP34WHfVrp0gl4EAuybuvVEQuWPK/Ka3tr4ncvUQ=",
+        "lastModified": 1798559006,
+        "narHash": "sha256-Jsdw2Ft4m7YJ8DZFuNzY7jPcvcd1ZrZCyMC1XEX00r0=",
         "owner": "Openmesh-Network",
         "repo": "xnodeos",
-        "rev": "ae43828d739f5ade87be54f8ce51246952922b1e",
+        "rev": "b6680a9e1d301b5e3c05444ceb8255b646dbb693",
         "type": "github"
       },
       "original": {
