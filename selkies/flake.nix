@@ -139,6 +139,7 @@
               };
               systemd.tmpfiles.rules = [
                 "d /home/xnode/.config/noctalia 0755 xnode xnode -"
+                "L+ /home/xnode/.local/state/noctalia/settings.toml - - - - /dev/null" # Prevent noctalia from writing config overwrites
                 "L+ /home/xnode/.config/noctalia/config.toml - - - - ${
                   (pkgs.formats.toml { }).generate "noctalia-config.toml" {
                     bar.default = {
@@ -208,7 +209,9 @@
                     };
                   };
                   roles = {
-                    "owner" = { pathPatterns = [ [ ".*" ] ]; };
+                    "owner" = {
+                      pathPatterns = [ [ ".*" ] ];
+                    };
                   };
                   locations = builtins.attrNames args.config.xnode.reverse-proxy.https.${domain};
                 };
