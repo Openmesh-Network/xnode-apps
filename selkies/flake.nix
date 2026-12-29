@@ -86,7 +86,7 @@
                           export XDG_RUNTIME_DIR="/run/user/$(id -u)"
                           export DBUS_SESSION_BUS_ADDRESS="unix:path=''${XDG_RUNTIME_DIR}/bus"
                           LABWC_SOCKET=$(find "$XDG_RUNTIME_DIR"/selkies-session-* -maxdepth 1 -name 'wayland-*' -type s 2>/dev/null | head -1)
-                          WAYLAND_DISPLAY=$LABWC_SOCKET systemctl --user import-environment WAYLAND_DISPLAY
+                          WAYLAND_DISPLAY=$LABWC_SOCKET systemctl --user import-environment WAYLAND_DISPLAY PULSE_SERVER
                           systemctl --user --no-block start labwc-session.target
                         '';
                       }
@@ -96,6 +96,7 @@
                           export XDG_RUNTIME_DIR="/run/user/$(id -u)"
                           export DBUS_SESSION_BUS_ADDRESS="unix:path=''${XDG_RUNTIME_DIR}/bus"
                           systemctl --user stop graphical-session.target
+                          systemctl --user unset-environment WAYLAND_DISPLAY PULSE_SERVER
                         '';
                       }
                     ]
